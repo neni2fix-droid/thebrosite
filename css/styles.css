@@ -227,6 +227,12 @@ section[id],
 
 .btn--block { width: 100%; }
 
+.btn__arrow {
+  display: inline-block;
+  font-size: 1.15em;
+  line-height: 1;
+}
+
 .btn-row {
   display: flex;
   flex-wrap: wrap;
@@ -238,6 +244,25 @@ section[id],
   cursor: progress;
   opacity: 0.82;
   transform: none;
+}
+
+.eyebrow {
+  margin: 0 0 0.7rem;
+  color: var(--orange-hover);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.eyebrow--light {
+  color: var(--orange-soft);
+}
+
+.section-head .eyebrow {
+  margin-bottom: 0.65rem;
 }
 
 .section-head {
@@ -361,6 +386,14 @@ section[id],
 
 .hero__orb--one { top: -6rem; right: -7rem; }
 .hero__orb--two { bottom: -8rem; left: -8rem; transform: scale(0.7); }
+
+@media (min-width: 700px) and (max-width: 899px) {
+  .hero__orb--one {
+    width: min(18vw, 108px);
+    top: -2.8rem;
+    right: -5.4rem;
+  }
+}
 
 .hero__inner {
   position: relative;
