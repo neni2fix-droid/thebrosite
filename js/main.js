@@ -95,13 +95,21 @@ function renderEvents() {
     .join("");
 }
 
+function isPlaceholderNewsExcerpt(excerpt) {
+  const text = String(excerpt || "").trim();
+  return !text || text.toLowerCase() === "[excerpt to be supplied]";
+}
+
 function renderNews() {
   const grid = document.getElementById("news-grid");
   if (!grid || !Array.isArray(data.news)) return;
 
-  grid.innerHTML = data.news
-    .map(
-      (item) => `
+  const cards = data.news.map((item) => {
+    const excerpt = isPlaceholderNewsExcerpt(item.excerpt)
+      ? ""
+      : `<p class="news-card__excerpt">${esc(item.excerpt)}</p>`;
+
+    return `
       <article class="news-card reveal">
         <p class="tag tag--lavender">News</p>
         <h3>${esc(item.title)}</h3>
@@ -110,10 +118,17 @@ function renderNews() {
           <span aria-hidden="true">·</span>
           <span>By ${esc(item.author)}</span>
         </p>
-        <p class="news-card__excerpt">${esc(item.excerpt || "[excerpt to be supplied]")}</p>
-      </article>`
-    )
-    .join("");
+        ${excerpt}
+      </article>`;
+  });
+
+  const hasVisibleCard = data.news.some(
+    (item) => String(item.title || "").trim() || !isPlaceholderNewsExcerpt(item.excerpt)
+  );
+
+  grid.innerHTML = hasVisibleCard
+    ? cards.join("")
+    : `<p class="news-grid__empty">Stories coming soon</p>`;
 }
 
 function renderDonation() {
@@ -325,7 +340,7 @@ function initForm() {
   };
 
   const fallbackContact =
-    "Alternatively, email info@thebrotherfoundation.org or call 024 418 85 41.";
+    "Alternatively, email info@thebrothersfoundation.org or call 024 418 85 41.";
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
