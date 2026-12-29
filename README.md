@@ -151,11 +151,11 @@ Or run `npx vercel` from this folder and accept the defaults.
 These items were **not** supplied or could **not** be verified during this build. The foundation must confirm them before the site goes live.
 
 1. **Donation details** — mobile money `0530445561` and Ecobank account `1441004769184` (account name THE BROTHERS FOUNDATION). Confirm they are current, correct and belong to the foundation. The site explicitly states that online payment is not live and that details must be verified.
-2. **Email spelling** — `info@thebrotherfoundation.org` was provided as "thebrotherfoundation.org" (singular "brother"), while the organisation is "The Brothers Foundation". Confirm which domain is correct.
+2. **Email spelling** — the site uses `info@thebrothersfoundation.org`. Confirm this inbox is monitored. Mail routing and DNS were not changed as part of the spelling fix.
 3. **Phone numbers** — `024 418 85 41` and `024 007 03 30`. Confirm both are reachable and correct.
 4. **Address** — "Hudson Road, Mckeown Asokwa, Ghana". Confirm the exact spelling and postal details.
 5. **News dates** — the four supplied news items are dated **2020**, but the foundation's stated founding year is **2021**. Confirm the dates or the founding year.
-6. **News excerpts** — all four are `[excerpt to be supplied]`. Supply the real text; add links if full articles exist.
+6. **News excerpts** — all four are still `[excerpt to be supplied]`. The placeholder line is hidden on the cards until a real excerpt is added in `js/data.js`. Supply the real text; add links if full articles exist.
 7. **Event descriptions** — only titles, dates and locations were supplied. No descriptions were invented. Add real descriptions if wanted.
 8. **Impact figures** — none were supplied, so no numbers appear. Supply verified figures (with a report or source) before publishing any.
 9. **Logo** — replace the placeholder with the official artwork (fully violet, white on violet).

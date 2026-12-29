@@ -96,7 +96,7 @@ const SITE_DATA = {
     phoneHref: "tel:+233244188541",
     mobile: "024 007 03 30",
     mobileHref: "tel:+233240070330",
-    email: "info@thebrotherfoundation.org",
+    email: "info@thebrothersfoundation.org",
     address: "Hudson Road, Mckeown Asokwa, Ghana",
   },
 

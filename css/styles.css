@@ -959,6 +959,14 @@ section[id],
   line-height: 1.6;
 }
 
+.news-grid__empty {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--violet-text);
+  font-size: 1.05rem;
+  text-align: center;
+}
+
 /* ---------- Donate ---------- */
 .donate-grid {
   display: grid;
@@ -1353,9 +1361,13 @@ section[id],
   margin-top: clamp(2.25rem, 5vw, 3rem);
   padding-block: 1.35rem 1.8rem;
   border-top: 1px solid rgba(255, 255, 255, 0.22);
-  color: rgba(255, 255, 255, 0.72);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 0.8rem;
   line-height: 1.6;
+}
+
+.footer__bottom p {
+  color: rgba(255, 255, 255, 0.92);
 }
 
 /* Very small phones: keep the header on one line */
